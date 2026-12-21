@@ -171,7 +171,7 @@ Alternatively, you may explore the articles at <https://blog.ip2location.com> fo
 
 - [IP2Location.io IP Geolocation API](https://www.ip2location.io)
 
-- [IP2Location LITE IP-ASN Database](https://lite.ip2location.com/database-asn)
+- [IP2Location LITE ASN Database](https://lite.ip2location.com/database-asn)
 
 - [IP2WHOIS WHOIS Domain Lookup](https://www.ip2whois.com/)
 
